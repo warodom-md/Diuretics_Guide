@@ -26,9 +26,10 @@ const LadderIcon = mk(<path d="M8 3v18M16 3v18M8 8h8M8 13h8M8 18h8" />);
 
 
 /* ---------- Data ---------- */
-const VERSION = 'v1.2.1';
+const VERSION = 'v1.2.2';
 const CHANGELOG = [
-  { v: 'v1.2.1', date: '2026-12-24',
+  {v:"v1.2.2",date:"2027-01-01",en:["The title header now has a soft colour for the app’s topic."],th:["หัวข้อแอปมีพื้นสีอ่อนตามหมวดของแอปแล้ว"]},
+{ v: 'v1.2.1', date: '2026-12-24',
     en: ['The version number is now at the bottom of the page, as on the MED Library home page. Tap it to open this update log.'],
     th: ['เลขเวอร์ชันย้ายไปอยู่ด้านล่างของหน้า เหมือนหน้าแรกของ MED Library แตะเพื่อเปิดประวัติการอัปเดตนี้'] },
   { v: 'v1.2.0', date: '2026-11-04',
